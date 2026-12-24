@@ -6,3 +6,6 @@ function greet(){
 function showDate(){
     document.getElementById("message").innerText = new Date().toLocaleDateString();
 }
+function clearMessage() {
+    document.getElementById("message").innerText = "";
+}
